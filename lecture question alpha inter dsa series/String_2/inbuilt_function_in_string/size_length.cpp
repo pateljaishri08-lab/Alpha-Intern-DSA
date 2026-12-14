@@ -11,11 +11,12 @@ int main (){
 // we can use size 
 
 
-#include <iostream>
-using namespace std;
-int main (){
-    string  str = "alpha_intern";
+// #include <iostream>
+// using namespace std;
 
-    cout<<str.size();
+// int main (){
+//     string  str = "alpha_intern";
 
-}
+//     cout<<str.size();
+
+// }
